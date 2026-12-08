@@ -1,9 +1,9 @@
 
 //THIS IS MY Credentials , replace with yours
 class DropboxConfig {
-  static const appKey = "YOUR_App_KEY";
-  static const appSeciret="YOUR_APP_SECRET";
-  static const refreshToken = "YOUR_REFRESH_TOKEN";
+  static const appKey = "cqxeakf2od9331d";
+  static const appSeciret="o6z55n3rryjoxcn";
+  static const refreshToken = "RZvaAZjA7hAAAAAAAAAAAY5YG43cgTrRSK0978rTn_-Pi47J6CO5lpC1_heJOQrv";
 }
 
 ///DROP BOX ADMIN PANNEL =>https://www.dropbox.com/home
